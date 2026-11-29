@@ -945,3 +945,4 @@
 {"run_id": "2026-11-28T22Z", "ts": "2026-11-28T22:00:00Z", "name": "United Arab Emirates", "index": 1.41, "raw": 0.196, "confidence": 0.798, "n_events": 227}
 {"run_id": "2026-11-29T04Z", "ts": "2026-11-29T04:00:00Z", "name": "United Arab Emirates", "index": 1.83, "raw": 0.405, "confidence": 0.798, "n_events": 235}
 {"run_id": "2026-11-29T14Z", "ts": "2026-11-29T14:00:00Z", "name": "United Arab Emirates", "index": 1.68, "raw": 0.328, "confidence": 0.798, "n_events": 221}
+{"run_id": "2026-11-29T22Z", "ts": "2026-11-29T22:00:00Z", "name": "United Arab Emirates", "index": 1.65, "raw": 0.311, "confidence": 0.798, "n_events": 232}

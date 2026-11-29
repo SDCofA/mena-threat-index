@@ -945,3 +945,4 @@
 {"run_id": "2026-11-28T22Z", "ts": "2026-11-28T22:00:00Z", "name": "Bahrain", "index": 1.83, "raw": 0.401, "confidence": 0.801, "n_events": 173}
 {"run_id": "2026-11-29T04Z", "ts": "2026-11-29T04:00:00Z", "name": "Bahrain", "index": 2.23, "raw": 0.611, "confidence": 0.8, "n_events": 176}
 {"run_id": "2026-11-29T14Z", "ts": "2026-11-29T14:00:00Z", "name": "Bahrain", "index": 2.44, "raw": 0.724, "confidence": 0.801, "n_events": 164}
+{"run_id": "2026-11-29T22Z", "ts": "2026-11-29T22:00:00Z", "name": "Bahrain", "index": 2.23, "raw": 0.613, "confidence": 0.801, "n_events": 164}

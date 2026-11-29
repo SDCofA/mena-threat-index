@@ -945,3 +945,4 @@
 {"run_id": "2026-11-28T22Z", "ts": "2026-11-28T22:00:00Z", "name": "Somalia", "index": 2.94, "raw": 1.012, "confidence": 0.802, "n_events": 116}
 {"run_id": "2026-11-29T04Z", "ts": "2026-11-29T04:00:00Z", "name": "Somalia", "index": 2.82, "raw": 0.943, "confidence": 0.801, "n_events": 127}
 {"run_id": "2026-11-29T14Z", "ts": "2026-11-29T14:00:00Z", "name": "Somalia", "index": 2.09, "raw": 0.537, "confidence": 0.797, "n_events": 119}
+{"run_id": "2026-11-29T22Z", "ts": "2026-11-29T22:00:00Z", "name": "Somalia", "index": 2.47, "raw": 0.743, "confidence": 0.796, "n_events": 121}
