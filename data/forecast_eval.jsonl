@@ -933,3 +933,4 @@
 {"run_id": "2026-11-29T14Z", "ts": "2026-11-29T14:00:00Z", "actual": 2.02, "model_pred": 2.04, "naive_pred": 2.05, "err_model": 0.02, "err_naive": 0.03}
 {"run_id": "2026-11-29T22Z", "ts": "2026-11-29T22:00:00Z", "actual": 2.01, "model_pred": 2.01, "naive_pred": 2.02, "err_model": 0.0, "err_naive": 0.01}
 {"run_id": "2026-11-30T06Z", "ts": "2026-11-30T06:00:00Z", "actual": 2.01, "model_pred": 2.0, "naive_pred": 2.01, "err_model": 0.01, "err_naive": 0.0}
+{"run_id": "2026-11-30T20Z", "ts": "2026-11-30T20:00:00Z", "actual": 1.97, "model_pred": 2.01, "naive_pred": 2.01, "err_model": 0.04, "err_naive": 0.04}
