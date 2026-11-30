@@ -946,3 +946,4 @@
 {"run_id": "2026-11-29T04Z", "ts": "2026-11-29T04:00:00Z", "name": "Tunisia", "index": 1.04, "raw": 0.016, "confidence": 0.796, "n_events": 104}
 {"run_id": "2026-11-29T14Z", "ts": "2026-11-29T14:00:00Z", "name": "Tunisia", "index": 1.02, "raw": 0.009, "confidence": 0.796, "n_events": 111}
 {"run_id": "2026-11-29T22Z", "ts": "2026-11-29T22:00:00Z", "name": "Tunisia", "index": 1.08, "raw": 0.037, "confidence": 0.794, "n_events": 96}
+{"run_id": "2026-11-30T06Z", "ts": "2026-11-30T06:00:00Z", "name": "Tunisia", "index": 1.08, "raw": 0.036, "confidence": 0.794, "n_events": 90}

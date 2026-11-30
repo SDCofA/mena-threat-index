@@ -946,3 +946,4 @@
 {"run_id": "2026-11-29T04Z", "ts": "2026-11-29T04:00:00Z", "name": "Sudan", "index": 2.03, "raw": 0.505, "confidence": 0.797, "n_events": 131}
 {"run_id": "2026-11-29T14Z", "ts": "2026-11-29T14:00:00Z", "name": "Sudan", "index": 2.45, "raw": 0.731, "confidence": 0.799, "n_events": 134}
 {"run_id": "2026-11-29T22Z", "ts": "2026-11-29T22:00:00Z", "name": "Sudan", "index": 2.43, "raw": 0.719, "confidence": 0.794, "n_events": 128}
+{"run_id": "2026-11-30T06Z", "ts": "2026-11-30T06:00:00Z", "name": "Sudan", "index": 2.23, "raw": 0.61, "confidence": 0.8, "n_events": 134}

@@ -946,3 +946,4 @@
 {"run_id": "2026-11-29T04Z", "ts": "2026-11-29T04:00:00Z", "name": "Yemen", "index": 2.07, "raw": 0.528, "confidence": 0.803, "n_events": 149}
 {"run_id": "2026-11-29T14Z", "ts": "2026-11-29T14:00:00Z", "name": "Yemen", "index": 2.51, "raw": 0.763, "confidence": 0.799, "n_events": 160}
 {"run_id": "2026-11-29T22Z", "ts": "2026-11-29T22:00:00Z", "name": "Yemen", "index": 3.08, "raw": 1.096, "confidence": 0.804, "n_events": 160}
+{"run_id": "2026-11-30T06Z", "ts": "2026-11-30T06:00:00Z", "name": "Yemen", "index": 2.88, "raw": 0.977, "confidence": 0.801, "n_events": 158}
