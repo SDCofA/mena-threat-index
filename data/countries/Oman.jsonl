@@ -950,3 +950,4 @@
 {"run_id": "2026-11-30T20Z", "ts": "2026-11-30T20:00:00Z", "name": "Oman", "index": 1.55, "raw": 0.261, "confidence": 0.8, "n_events": 121}
 {"run_id": "2026-12-01T10Z", "ts": "2026-12-01T10:00:00Z", "name": "Oman", "index": 1.93, "raw": 0.452, "confidence": 0.402, "n_events": 31}
 {"run_id": "2026-12-02T10Z", "ts": "2026-12-02T10:00:00Z", "name": "Oman", "index": 1.55, "raw": 0.263, "confidence": 0.797, "n_events": 130}
+{"run_id": "2026-12-03T14Z", "ts": "2026-12-03T14:00:00Z", "name": "Oman", "index": 1.53, "raw": 0.255, "confidence": 0.799, "n_events": 120}
