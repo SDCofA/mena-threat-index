@@ -952,3 +952,4 @@
 {"run_id": "2026-12-02T10Z", "ts": "2026-12-02T10:00:00Z", "name": "Lebanon", "index": 3.5, "raw": 1.354, "confidence": 0.802, "n_events": 173}
 {"run_id": "2026-12-03T14Z", "ts": "2026-12-03T14:00:00Z", "name": "Lebanon", "index": 2.33, "raw": 0.664, "confidence": 0.795, "n_events": 174}
 {"run_id": "2026-12-04T08Z", "ts": "2026-12-04T08:00:00Z", "name": "Lebanon", "index": 1.62, "raw": 0.297, "confidence": 0.8, "n_events": 164}
+{"run_id": "2026-12-04T18Z", "ts": "2026-12-04T18:00:00Z", "name": "Lebanon", "index": 1.37, "raw": 0.173, "confidence": 0.799, "n_events": 154}
