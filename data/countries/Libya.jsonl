@@ -968,3 +968,4 @@
 {"run_id": "2026-12-10T06Z", "ts": "2026-12-10T06:00:00Z", "name": "Libya", "index": 1.68, "raw": 0.326, "confidence": 0.802, "n_events": 129}
 {"run_id": "2026-12-11T00Z", "ts": "2026-12-11T00:00:00Z", "name": "Libya", "index": 2.57, "raw": 0.799, "confidence": 0.804, "n_events": 131}
 {"run_id": "2026-12-11T16Z", "ts": "2026-12-11T16:00:00Z", "name": "Libya", "index": 2.64, "raw": 0.838, "confidence": 0.797, "n_events": 133}
+{"run_id": "2026-12-12T08Z", "ts": "2026-12-12T08:00:00Z", "name": "Libya", "index": 2.12, "raw": 0.554, "confidence": 0.795, "n_events": 132}
