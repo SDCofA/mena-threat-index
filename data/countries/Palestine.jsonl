@@ -971,3 +971,4 @@
 {"run_id": "2026-12-12T08Z", "ts": "2026-12-12T08:00:00Z", "name": "Palestine", "index": 2.34, "raw": 0.673, "confidence": 0.795, "n_events": 183}
 {"run_id": "2026-12-13T00Z", "ts": "2026-12-13T00:00:00Z", "name": "Palestine", "index": 3.58, "raw": 1.406, "confidence": 0.802, "n_events": 159}
 {"run_id": "2026-12-13T14Z", "ts": "2026-12-13T14:00:00Z", "name": "Palestine", "index": 2.75, "raw": 0.9, "confidence": 0.798, "n_events": 159}
+{"run_id": "2026-12-14T06Z", "ts": "2026-12-14T06:00:00Z", "name": "Palestine", "index": 2.65, "raw": 0.843, "confidence": 0.796, "n_events": 168}

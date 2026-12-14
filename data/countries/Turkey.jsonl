@@ -971,3 +971,4 @@
 {"run_id": "2026-12-12T08Z", "ts": "2026-12-12T08:00:00Z", "name": "Turkey", "index": 1.86, "raw": 0.416, "confidence": 0.798, "n_events": 248}
 {"run_id": "2026-12-13T00Z", "ts": "2026-12-13T00:00:00Z", "name": "Turkey", "index": 2.3, "raw": 0.648, "confidence": 0.795, "n_events": 257}
 {"run_id": "2026-12-13T14Z", "ts": "2026-12-13T14:00:00Z", "name": "Turkey", "index": 2.04, "raw": 0.511, "confidence": 0.795, "n_events": 257}
+{"run_id": "2026-12-14T06Z", "ts": "2026-12-14T06:00:00Z", "name": "Turkey", "index": 2.13, "raw": 0.561, "confidence": 0.795, "n_events": 245}
