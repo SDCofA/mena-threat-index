@@ -979,3 +979,4 @@
 {"run_id": "2026-12-17T04Z", "ts": "2026-12-17T04:00:00Z", "name": "Djibouti", "index": 1.47, "raw": 0.224, "confidence": 0.799, "n_events": 63}
 {"run_id": "2026-12-17T12Z", "ts": "2026-12-17T12:00:00Z", "name": "Djibouti", "index": 1.07, "raw": 0.032, "confidence": 0.816, "n_events": 96}
 {"run_id": "2026-12-17T18Z", "ts": "2026-12-17T18:00:00Z", "name": "Djibouti", "index": 1.05, "raw": 0.025, "confidence": 0.807, "n_events": 111}
+{"run_id": "2026-12-17T22Z", "ts": "2026-12-17T22:00:00Z", "name": "Djibouti", "index": 1.05, "raw": 0.023, "confidence": 0.807, "n_events": 118}
