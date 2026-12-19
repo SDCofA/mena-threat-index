@@ -984,3 +984,4 @@
 {"run_id": "2026-12-18T10Z", "ts": "2026-12-18T10:00:00Z", "name": "Kuwait", "index": 1.22, "raw": 0.104, "confidence": 0.798, "n_events": 175}
 {"run_id": "2026-12-18T16Z", "ts": "2026-12-18T16:00:00Z", "name": "Kuwait", "index": 1.24, "raw": 0.11, "confidence": 0.799, "n_events": 157}
 {"run_id": "2026-12-18T20Z", "ts": "2026-12-18T20:00:00Z", "name": "Kuwait", "index": 1.18, "raw": 0.085, "confidence": 0.799, "n_events": 153}
+{"run_id": "2026-12-19T00Z", "ts": "2026-12-19T00:00:00Z", "name": "Kuwait", "index": 1.38, "raw": 0.178, "confidence": 0.8, "n_events": 152}

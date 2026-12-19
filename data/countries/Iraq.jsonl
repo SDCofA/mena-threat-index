@@ -984,3 +984,4 @@
 {"run_id": "2026-12-18T10Z", "ts": "2026-12-18T10:00:00Z", "name": "Iraq", "index": 2.57, "raw": 0.798, "confidence": 0.799, "n_events": 176}
 {"run_id": "2026-12-18T16Z", "ts": "2026-12-18T16:00:00Z", "name": "Iraq", "index": 2.95, "raw": 1.016, "confidence": 0.803, "n_events": 148}
 {"run_id": "2026-12-18T20Z", "ts": "2026-12-18T20:00:00Z", "name": "Iraq", "index": 2.46, "raw": 0.737, "confidence": 0.803, "n_events": 156}
+{"run_id": "2026-12-19T00Z", "ts": "2026-12-19T00:00:00Z", "name": "Iraq", "index": 2.48, "raw": 0.747, "confidence": 0.802, "n_events": 158}
