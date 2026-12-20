@@ -993,3 +993,4 @@
 {"run_id": "2026-12-20T08Z", "ts": "2026-12-20T08:00:00Z", "name": "Iran", "index": 3.66, "raw": 1.463, "confidence": 0.585, "n_events": 35}
 {"run_id": "2026-12-20T14Z", "ts": "2026-12-20T14:00:00Z", "name": "Iran", "index": 4.53, "raw": 2.076, "confidence": 0.794, "n_events": 134}
 {"run_id": "2026-12-20T18Z", "ts": "2026-12-20T18:00:00Z", "name": "Iran", "index": 4.86, "raw": 2.336, "confidence": 0.795, "n_events": 132}
+{"run_id": "2026-12-20T22Z", "ts": "2026-12-20T22:00:00Z", "name": "Iran", "index": 4.62, "raw": 2.143, "confidence": 0.795, "n_events": 131}
