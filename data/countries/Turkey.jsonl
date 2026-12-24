@@ -1005,3 +1005,4 @@
 {"run_id": "2026-12-23T16Z", "ts": "2026-12-23T16:00:00Z", "name": "Turkey", "index": 1.8, "raw": 0.386, "confidence": 0.796, "n_events": 261}
 {"run_id": "2026-12-23T22Z", "ts": "2026-12-23T22:00:00Z", "name": "Turkey", "index": 1.87, "raw": 0.423, "confidence": 0.798, "n_events": 251}
 {"run_id": "2026-12-24T04Z", "ts": "2026-12-24T04:00:00Z", "name": "Turkey", "index": 1.79, "raw": 0.383, "confidence": 0.799, "n_events": 251}
+{"run_id": "2026-12-24T12Z", "ts": "2026-12-24T12:00:00Z", "name": "Turkey", "index": 1.48, "raw": 0.226, "confidence": 0.796, "n_events": 252}

@@ -1005,3 +1005,4 @@
 {"run_id": "2026-12-23T16Z", "ts": "2026-12-23T16:00:00Z", "name": "Saudi Arabia", "index": 1.28, "raw": 0.131, "confidence": 0.799, "n_events": 205}
 {"run_id": "2026-12-23T22Z", "ts": "2026-12-23T22:00:00Z", "name": "Saudi Arabia", "index": 1.2, "raw": 0.092, "confidence": 0.8, "n_events": 199}
 {"run_id": "2026-12-24T04Z", "ts": "2026-12-24T04:00:00Z", "name": "Saudi Arabia", "index": 1.23, "raw": 0.108, "confidence": 0.8, "n_events": 196}
+{"run_id": "2026-12-24T12Z", "ts": "2026-12-24T12:00:00Z", "name": "Saudi Arabia", "index": 1.1, "raw": 0.048, "confidence": 0.799, "n_events": 203}
