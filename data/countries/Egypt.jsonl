@@ -1006,3 +1006,4 @@
 {"run_id": "2026-12-23T22Z", "ts": "2026-12-23T22:00:00Z", "name": "Egypt", "index": 1.23, "raw": 0.11, "confidence": 0.795, "n_events": 193}
 {"run_id": "2026-12-24T04Z", "ts": "2026-12-24T04:00:00Z", "name": "Egypt", "index": 1.12, "raw": 0.057, "confidence": 0.796, "n_events": 189}
 {"run_id": "2026-12-24T12Z", "ts": "2026-12-24T12:00:00Z", "name": "Egypt", "index": 1.53, "raw": 0.253, "confidence": 0.795, "n_events": 195}
+{"run_id": "2026-12-24T18Z", "ts": "2026-12-24T18:00:00Z", "name": "Egypt", "index": 1.38, "raw": 0.178, "confidence": 0.795, "n_events": 196}

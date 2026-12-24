@@ -1006,3 +1006,4 @@
 {"run_id": "2026-12-23T22Z", "ts": "2026-12-23T22:00:00Z", "name": "Lebanon", "index": 1.73, "raw": 0.351, "confidence": 0.794, "n_events": 176}
 {"run_id": "2026-12-24T04Z", "ts": "2026-12-24T04:00:00Z", "name": "Lebanon", "index": 1.65, "raw": 0.311, "confidence": 0.796, "n_events": 178}
 {"run_id": "2026-12-24T12Z", "ts": "2026-12-24T12:00:00Z", "name": "Lebanon", "index": 1.39, "raw": 0.186, "confidence": 0.8, "n_events": 173}
+{"run_id": "2026-12-24T18Z", "ts": "2026-12-24T18:00:00Z", "name": "Lebanon", "index": 1.47, "raw": 0.224, "confidence": 0.802, "n_events": 168}
