@@ -1007,3 +1007,4 @@
 {"run_id": "2026-12-24T04Z", "ts": "2026-12-24T04:00:00Z", "name": "Algeria", "index": 1.38, "raw": 0.179, "confidence": 0.795, "n_events": 159}
 {"run_id": "2026-12-24T12Z", "ts": "2026-12-24T12:00:00Z", "name": "Algeria", "index": 1.41, "raw": 0.192, "confidence": 0.796, "n_events": 148}
 {"run_id": "2026-12-24T18Z", "ts": "2026-12-24T18:00:00Z", "name": "Algeria", "index": 1.17, "raw": 0.081, "confidence": 0.797, "n_events": 148}
+{"run_id": "2026-12-24T22Z", "ts": "2026-12-24T22:00:00Z", "name": "Algeria", "index": 1.2, "raw": 0.095, "confidence": 0.796, "n_events": 150}
