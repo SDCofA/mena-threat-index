@@ -1023,3 +1023,4 @@
 {"run_id": "2026-12-25T04Z", "ts": "2026-12-25T04:00:00Z", "index": 1.89, "raw": 1.852, "status": "STABLE", "confidence": 0.792, "n_events": 3726, "forecast_next": 1.89, "seed": false}
 {"run_id": "2026-12-25T12Z", "ts": "2026-12-25T12:00:00Z", "index": 1.92, "raw": 2.03, "status": "STABLE", "confidence": 0.799, "n_events": 3647, "forecast_next": 1.92, "seed": false}
 {"run_id": "2026-12-25T18Z", "ts": "2026-12-25T18:00:00Z", "index": 1.94, "raw": 2.015, "status": "STABLE", "confidence": 0.798, "n_events": 3579, "forecast_next": 1.94, "seed": false}
+{"run_id": "2026-12-25T22Z", "ts": "2026-12-25T22:00:00Z", "index": 1.95, "raw": 2.013, "status": "STABLE", "confidence": 0.798, "n_events": 3567, "forecast_next": 1.95, "seed": false}
