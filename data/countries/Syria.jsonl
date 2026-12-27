@@ -1017,3 +1017,4 @@
 {"run_id": "2026-12-26T18Z", "ts": "2026-12-26T18:00:00Z", "name": "Syria", "index": 1.95, "raw": 0.465, "confidence": 0.797, "n_events": 145}
 {"run_id": "2026-12-26T22Z", "ts": "2026-12-26T22:00:00Z", "name": "Syria", "index": 1.68, "raw": 0.328, "confidence": 0.796, "n_events": 154}
 {"run_id": "2026-12-27T04Z", "ts": "2026-12-27T04:00:00Z", "name": "Syria", "index": 2.32, "raw": 0.659, "confidence": 0.794, "n_events": 160}
+{"run_id": "2026-12-27T12Z", "ts": "2026-12-27T12:00:00Z", "name": "Syria", "index": 3.3, "raw": 1.232, "confidence": 0.8, "n_events": 169}

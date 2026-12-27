@@ -1017,3 +1017,4 @@
 {"run_id": "2026-12-26T18Z", "ts": "2026-12-26T18:00:00Z", "name": "Mauritania", "index": 1.05, "raw": 0.024, "confidence": 0.794, "n_events": 72}
 {"run_id": "2026-12-26T22Z", "ts": "2026-12-26T22:00:00Z", "name": "Mauritania", "index": 1.05, "raw": 0.021, "confidence": 0.794, "n_events": 72}
 {"run_id": "2026-12-27T04Z", "ts": "2026-12-27T04:00:00Z", "name": "Mauritania", "index": 1.04, "raw": 0.019, "confidence": 0.794, "n_events": 67}
+{"run_id": "2026-12-27T12Z", "ts": "2026-12-27T12:00:00Z", "name": "Mauritania", "index": 1.01, "raw": 0.004, "confidence": 0.794, "n_events": 69}
