@@ -1016,3 +1016,4 @@
 {"run_id": "2026-12-26T12Z", "ts": "2026-12-26T12:00:00Z", "name": "Jordan", "index": 1.08, "raw": 0.036, "confidence": 0.8, "n_events": 155}
 {"run_id": "2026-12-26T18Z", "ts": "2026-12-26T18:00:00Z", "name": "Jordan", "index": 1.06, "raw": 0.027, "confidence": 0.805, "n_events": 160}
 {"run_id": "2026-12-26T22Z", "ts": "2026-12-26T22:00:00Z", "name": "Jordan", "index": 1.05, "raw": 0.022, "confidence": 0.802, "n_events": 163}
+{"run_id": "2026-12-27T04Z", "ts": "2026-12-27T04:00:00Z", "name": "Jordan", "index": 1.75, "raw": 0.362, "confidence": 0.805, "n_events": 166}
