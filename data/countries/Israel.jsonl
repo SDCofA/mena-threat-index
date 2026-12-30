@@ -1026,3 +1026,4 @@
 {"run_id": "2026-12-29T08Z", "ts": "2026-12-29T08:00:00Z", "name": "Israel", "index": 2.41, "raw": 0.709, "confidence": 0.797, "n_events": 180}
 {"run_id": "2026-12-29T16Z", "ts": "2026-12-29T16:00:00Z", "name": "Israel", "index": 2.33, "raw": 0.664, "confidence": 0.794, "n_events": 189}
 {"run_id": "2026-12-29T22Z", "ts": "2026-12-29T22:00:00Z", "name": "Israel", "index": 2.12, "raw": 0.554, "confidence": 0.794, "n_events": 185}
+{"run_id": "2026-12-30T04Z", "ts": "2026-12-30T04:00:00Z", "name": "Israel", "index": 1.79, "raw": 0.383, "confidence": 0.798, "n_events": 175}
