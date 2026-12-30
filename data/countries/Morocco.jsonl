@@ -1028,3 +1028,4 @@
 {"run_id": "2026-12-29T22Z", "ts": "2026-12-29T22:00:00Z", "name": "Morocco", "index": 1.23, "raw": 0.109, "confidence": 0.797, "n_events": 182}
 {"run_id": "2026-12-30T04Z", "ts": "2026-12-30T04:00:00Z", "name": "Morocco", "index": 1.22, "raw": 0.102, "confidence": 0.794, "n_events": 183}
 {"run_id": "2026-12-30T12Z", "ts": "2026-12-30T12:00:00Z", "name": "Morocco", "index": 1.08, "raw": 0.04, "confidence": 0.795, "n_events": 169}
+{"run_id": "2026-12-30T20Z", "ts": "2026-12-30T20:00:00Z", "name": "Morocco", "index": 1.2, "raw": 0.095, "confidence": 0.798, "n_events": 177}
