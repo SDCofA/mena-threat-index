@@ -1035,3 +1035,4 @@
 {"run_id": "2027-01-01T00Z", "ts": "2027-01-01T00:00:00Z", "name": "Egypt", "index": 1.54, "raw": 0.26, "confidence": 0.794, "n_events": 195}
 {"run_id": "2027-01-01T08Z", "ts": "2027-01-01T08:00:00Z", "name": "Egypt", "index": 1.63, "raw": 0.302, "confidence": 0.796, "n_events": 193}
 {"run_id": "2027-01-01T16Z", "ts": "2027-01-01T16:00:00Z", "name": "Egypt", "index": 1.39, "raw": 0.183, "confidence": 0.797, "n_events": 195}
+{"run_id": "2027-01-01T22Z", "ts": "2027-01-01T22:00:00Z", "name": "Egypt", "index": 1.46, "raw": 0.219, "confidence": 0.798, "n_events": 197}

@@ -1047,3 +1047,4 @@
 {"run_id": "2027-01-01T00Z", "ts": "2027-01-01T00:00:00Z", "index": 2.02, "raw": 1.892, "status": "STABLE", "confidence": 0.797, "n_events": 3776, "forecast_next": 2.02, "seed": false}
 {"run_id": "2027-01-01T08Z", "ts": "2027-01-01T08:00:00Z", "index": 2.01, "raw": 1.951, "status": "STABLE", "confidence": 0.796, "n_events": 3720, "forecast_next": 2.01, "seed": false}
 {"run_id": "2027-01-01T16Z", "ts": "2027-01-01T16:00:00Z", "index": 1.99, "raw": 1.925, "status": "STABLE", "confidence": 0.796, "n_events": 3579, "forecast_next": 1.98, "seed": false}
+{"run_id": "2027-01-01T22Z", "ts": "2027-01-01T22:00:00Z", "index": 1.99, "raw": 1.965, "status": "STABLE", "confidence": 0.797, "n_events": 3556, "forecast_next": 1.98, "seed": false}
