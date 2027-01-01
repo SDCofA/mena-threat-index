@@ -1033,3 +1033,4 @@
 {"run_id": "2026-12-31T10Z", "ts": "2026-12-31T10:00:00Z", "name": "Tunisia", "index": 1.0, "raw": -0.008, "confidence": 0.799, "n_events": 129}
 {"run_id": "2026-12-31T18Z", "ts": "2026-12-31T18:00:00Z", "name": "Tunisia", "index": 1.19, "raw": 0.088, "confidence": 0.797, "n_events": 124}
 {"run_id": "2027-01-01T00Z", "ts": "2027-01-01T00:00:00Z", "name": "Tunisia", "index": 1.18, "raw": 0.084, "confidence": 0.796, "n_events": 120}
+{"run_id": "2027-01-01T08Z", "ts": "2027-01-01T08:00:00Z", "name": "Tunisia", "index": 1.17, "raw": 0.079, "confidence": 0.794, "n_events": 109}
