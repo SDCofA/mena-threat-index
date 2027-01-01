@@ -1034,3 +1034,4 @@
 {"run_id": "2026-12-31T18Z", "ts": "2026-12-31T18:00:00Z", "name": "Bahrain", "index": 1.39, "raw": 0.186, "confidence": 0.795, "n_events": 149}
 {"run_id": "2027-01-01T00Z", "ts": "2027-01-01T00:00:00Z", "name": "Bahrain", "index": 1.16, "raw": 0.073, "confidence": 0.795, "n_events": 137}
 {"run_id": "2027-01-01T08Z", "ts": "2027-01-01T08:00:00Z", "name": "Bahrain", "index": 1.09, "raw": 0.041, "confidence": 0.794, "n_events": 134}
+{"run_id": "2027-01-01T16Z", "ts": "2027-01-01T16:00:00Z", "name": "Bahrain", "index": 1.33, "raw": 0.155, "confidence": 0.796, "n_events": 123}

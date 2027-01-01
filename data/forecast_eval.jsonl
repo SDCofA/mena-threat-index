@@ -1020,3 +1020,4 @@
 {"run_id": "2026-12-31T18Z", "ts": "2026-12-31T18:00:00Z", "actual": 2.05, "model_pred": 2.06, "naive_pred": 2.06, "err_model": 0.01, "err_naive": 0.01}
 {"run_id": "2027-01-01T00Z", "ts": "2027-01-01T00:00:00Z", "actual": 2.02, "model_pred": 2.05, "naive_pred": 2.05, "err_model": 0.03, "err_naive": 0.03}
 {"run_id": "2027-01-01T08Z", "ts": "2027-01-01T08:00:00Z", "actual": 2.01, "model_pred": 2.02, "naive_pred": 2.02, "err_model": 0.01, "err_naive": 0.01}
+{"run_id": "2027-01-01T16Z", "ts": "2027-01-01T16:00:00Z", "actual": 1.99, "model_pred": 2.01, "naive_pred": 2.01, "err_model": 0.02, "err_naive": 0.02}

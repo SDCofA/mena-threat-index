@@ -1034,3 +1034,4 @@
 {"run_id": "2026-12-31T18Z", "ts": "2026-12-31T18:00:00Z", "name": "Qatar", "index": 1.01, "raw": 0.003, "confidence": 0.799, "n_events": 161}
 {"run_id": "2027-01-01T00Z", "ts": "2027-01-01T00:00:00Z", "name": "Qatar", "index": 1.17, "raw": 0.077, "confidence": 0.808, "n_events": 162}
 {"run_id": "2027-01-01T08Z", "ts": "2027-01-01T08:00:00Z", "name": "Qatar", "index": 1.31, "raw": 0.148, "confidence": 0.804, "n_events": 161}
+{"run_id": "2027-01-01T16Z", "ts": "2027-01-01T16:00:00Z", "name": "Qatar", "index": 1.52, "raw": 0.25, "confidence": 0.799, "n_events": 160}
