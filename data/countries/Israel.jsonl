@@ -1036,3 +1036,4 @@
 {"run_id": "2027-01-01T08Z", "ts": "2027-01-01T08:00:00Z", "name": "Israel", "index": 2.21, "raw": 0.602, "confidence": 0.8, "n_events": 172}
 {"run_id": "2027-01-01T16Z", "ts": "2027-01-01T16:00:00Z", "name": "Israel", "index": 2.6, "raw": 0.817, "confidence": 0.796, "n_events": 164}
 {"run_id": "2027-01-01T22Z", "ts": "2027-01-01T22:00:00Z", "name": "Israel", "index": 2.51, "raw": 0.765, "confidence": 0.796, "n_events": 172}
+{"run_id": "2027-01-02T04Z", "ts": "2027-01-02T04:00:00Z", "name": "Israel", "index": 2.75, "raw": 0.901, "confidence": 0.804, "n_events": 191}

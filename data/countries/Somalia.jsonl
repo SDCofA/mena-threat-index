@@ -1036,3 +1036,4 @@
 {"run_id": "2027-01-01T08Z", "ts": "2027-01-01T08:00:00Z", "name": "Somalia", "index": 1.8, "raw": 0.39, "confidence": 0.803, "n_events": 146}
 {"run_id": "2027-01-01T16Z", "ts": "2027-01-01T16:00:00Z", "name": "Somalia", "index": 1.81, "raw": 0.393, "confidence": 0.804, "n_events": 148}
 {"run_id": "2027-01-01T22Z", "ts": "2027-01-01T22:00:00Z", "name": "Somalia", "index": 1.83, "raw": 0.402, "confidence": 0.805, "n_events": 149}
+{"run_id": "2027-01-02T04Z", "ts": "2027-01-02T04:00:00Z", "name": "Somalia", "index": 1.79, "raw": 0.383, "confidence": 0.803, "n_events": 130}
